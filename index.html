@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeadKey | Encrypted Android Vault</title>
+  <meta
+    name="description"
+    content="DeadKey is a private encrypted Android vault from Korelis Labs LLC."
+  >
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.55;
+    }
+
+    body {
+      margin: 0;
+      background: Canvas;
+      color: CanvasText;
+    }
+
+    main {
+      width: min(820px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 64px 0;
+    }
+
+    h1, h2 {
+      line-height: 1.15;
+    }
+
+    h1 {
+      font-size: clamp(2.5rem, 8vw, 4.5rem);
+      margin: 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+    }
+
+    .brand-logo {
+      width: 112px;
+      height: 112px;
+      flex: 0 0 auto;
+      border-radius: 24px;
+      box-shadow: 0 16px 40px rgb(20 42 112 / 28%);
+    }
+
+    .eyebrow {
+      margin: 0 0 0.25rem;
+      color: #6c63ff;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .lede {
+      max-width: 640px;
+      font-size: 1.25rem;
+    }
+
+    section {
+      margin-top: 3rem;
+    }
+
+    a {
+      color: LinkText;
+    }
+
+    @media (max-width: 520px) {
+      .brand {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="brand">
+      <svg
+        class="brand-logo"
+        viewBox="0 0 120 120"
+        role="img"
+        aria-label="DeadKey DK logo"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <defs>
+          <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#172e82"/>
+            <stop offset="1" stop-color="#1e3fa4"/>
+          </linearGradient>
+          <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#20e7ff"/>
+            <stop offset="1" stop-color="#8b12c9"/>
+          </linearGradient>
+        </defs>
+        <rect width="120" height="120" rx="24" fill="url(#background)"/>
+        <rect x="15" y="10" width="90" height="90" rx="25" fill="url(#rim)"/>
+        <rect x="26" y="21" width="68" height="68" rx="19" fill="#080d19"/>
+        <circle cx="65" cy="47" r="18" fill="#f8fafc"/>
+        <circle cx="65" cy="47" r="9" fill="#0b1320"/>
+        <circle cx="65" cy="47" r="5" fill="#7dd3fc"/>
+        <path d="M52 57 60 65 38 87 30 79Z" fill="#f8fafc"/>
+        <path d="M37 76 47 86 39 94 29 84Z" fill="#f8fafc"/>
+        <rect x="32" y="75" width="10" height="3" fill="#64748b"/>
+        <rect x="27" y="86" width="10" height="3" fill="#64748b"/>
+        <rect x="67" y="74" width="43" height="30" rx="10" fill="url(#rim)"/>
+        <rect x="69" y="76" width="39" height="26" rx="8" fill="#050811"/>
+        <text
+          x="88.5"
+          y="95"
+          fill="#f8fafc"
+          font-family="Segoe UI, sans-serif"
+          font-size="18"
+          font-weight="700"
+          text-anchor="middle"
+        >DK</text>
+      </svg>
+      <div>
+        <p class="eyebrow">Korelis Labs LLC</p>
+        <h1>DeadKey</h1>
+      </div>
+    </header>
+
+    <p class="lede">
+      A private encrypted vault for Android. Protect photos, videos,
+      documents, notes, and other files on your device without advertising,
+      analytics, or a DeadKey account.
+    </p>
+
+    <section>
+      <h2>Encrypted by design</h2>
+      <p>
+        Vault contents and metadata are encrypted locally. DeadKey includes
+        optional biometric unlock, privacy-focused display modes, and
+        encrypted backup and recovery tools.
+      </p>
+    </section>
+
+    <section>
+      <h2>Cloud backup is optional</h2>
+      <p>
+        Users can keep encrypted backups on their device or voluntarily
+        connect Google Drive, Microsoft OneDrive, or Dropbox. DeadKey encrypts
+        each backup before it leaves the device. Korelis Labs does not operate
+        an intermediary backup server.
+      </p>
+    </section>
+
+    <section>
+      <h2>Support and privacy</h2>
+      <p>
+        For support, contact
+        <a href="mailto:scott@korelislabs.com">scott@korelislabs.com</a>.
+      </p>
+      <p>
+        <a href="https://play.google.com/store/apps/details?id=com.korelis.deadkey">
+          View DeadKey on Google Play
+        </a>,
+        <a href="./privacy.html">read the DeadKey Privacy Policy</a>, or visit
+        <a href="https://korelislabs.com/">Korelis Labs</a>.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
