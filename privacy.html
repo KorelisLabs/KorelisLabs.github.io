@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeadKey Privacy Policy</title>
+  <meta
+    name="description"
+    content="Privacy policy for DeadKey, an encrypted Android vault from Korelis Labs LLC."
+  >
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.55;
+    }
+
+    body {
+      margin: 0;
+      background: Canvas;
+      color: CanvasText;
+    }
+
+    main {
+      width: min(760px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 48px 0 64px;
+    }
+
+    h1, h2 {
+      line-height: 1.2;
+    }
+
+    h1 {
+      margin-bottom: 0.25rem;
+    }
+
+    h2 {
+      margin-top: 2rem;
+    }
+
+    .updated {
+      margin-top: 0;
+      color: GrayText;
+    }
+
+    a {
+      color: LinkText;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>DeadKey Privacy Policy</h1>
+    <p class="updated">Last updated: July 26, 2026</p>
+
+    <p>
+      DeadKey is an encrypted Android vault provided by Korelis Labs LLC.
+      DeadKey is designed to keep vault contents under the user's control.
+    </p>
+
+    <h2>Information DeadKey handles</h2>
+    <p>
+      DeadKey stores vault contents, encrypted vault metadata, app settings,
+      and encrypted thumbnail cache files locally on the user's device.
+      DeadKey does not require a Korelis Labs account.
+    </p>
+    <p>
+      When a user voluntarily connects a cloud-backup provider, DeadKey may
+      access the selected provider account identifier or account label,
+      authorization credentials, backup-folder identifiers, and encrypted
+      DeadKey backup files. These details are used only to show the connected
+      account and to create, list, upload, download, and restore DeadKey
+      backups.
+    </p>
+
+    <h2>Optional cloud backups</h2>
+    <p>
+      Cloud backup is optional and is disabled until the user chooses a
+      provider and authorizes DeadKey. DeadKey encrypts a backup on the device
+      before uploading it. Vault PINs and unencrypted vault contents are not
+      sent to Korelis Labs or to the cloud provider. A backup contains
+      encrypted vault data and the encrypted key-wrapping material needed to
+      restore that data with the user's PIN or backup passphrase.
+    </p>
+    <ul>
+      <li>
+        <strong>Google Drive:</strong> DeadKey requests the
+        <code>drive.file</code> permission. This permits DeadKey to access only
+        the specific Google Drive files and folders that the user uses with
+        DeadKey. DeadKey does not request access to unrelated Drive files.
+      </li>
+      <li>
+        <strong>Microsoft OneDrive:</strong> DeadKey requests access to its
+        application folder and stores backups under
+        <code>Apps/DeadKey/DeadKey Backups</code>.
+      </li>
+      <li>
+        <strong>Dropbox:</strong> DeadKey requests scoped access to its
+        application folder and stores backups under
+        <code>Apps/DeadKey/DeadKey Backups</code>.
+      </li>
+    </ul>
+    <p>
+      Google, Microsoft, and Dropbox process account authorization and store
+      backup files under their own terms and privacy policies. Korelis Labs
+      does not operate an intermediary backup server and does not receive a
+      copy of a user's backup or cloud-account authorization data.
+    </p>
+
+    <h2>Google API data</h2>
+    <p>
+      Information received from Google APIs is used only to provide the
+      user-requested Google Drive backup and restore features. It is not used
+      for advertising, analytics, profiling, or sale, and it is not transferred
+      to Korelis Labs servers or other third parties.
+    </p>
+    <p>
+      DeadKey's use and transfer to any other app of information received from
+      Google APIs will adhere to the
+      <a href="https://developers.google.com/terms/api-services-user-data-policy">
+        Google API Services User Data Policy
+      </a>, including the Limited Use requirements.
+    </p>
+
+    <h2>Authorization data</h2>
+    <p>
+      Provider authorization is managed on the device by the provider's
+      authorization software or by DeadKey. Where DeadKey must retain a
+      Dropbox refresh credential for scheduled backups, it is encrypted using
+      a key held by the Android Keystore. DeadKey does not include provider
+      authorization data in a vault backup.
+    </p>
+
+    <h2>Analytics, advertising, and tracking</h2>
+    <p>
+      DeadKey does not include advertising, third-party analytics, or user
+      tracking, and Korelis Labs does not sell personal information.
+      Google Play and an optional cloud provider may independently process
+      information as described in their own privacy policies.
+    </p>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li>File access is used when the user imports or exports a file.</li>
+      <li>Biometric authentication is used only when the user enables biometric unlock.</li>
+      <li>Network access is used for an optional cloud-backup provider selected by the user.</li>
+    </ul>
+
+    <h2>Retention and deletion</h2>
+    <p>
+      Local DeadKey data remains on the device until the user deletes it,
+      resets the vault, clears app data, or uninstalls DeadKey. Disabling
+      scheduled backups stops future scheduled uploads and removes DeadKey's
+      locally retained Dropbox refresh credential.
+    </p>
+    <p>
+      Cloud backups remain in the user's cloud account until the user deletes
+      them there. A user can revoke DeadKey's access through the security or
+      connected-app settings of Google, Microsoft, or Dropbox.
+    </p>
+
+    <h2>Security</h2>
+    <p>
+      DeadKey uses authenticated encryption and Android platform security
+      controls to protect local vault data and cloud-backup authorization
+      material. No security method can guarantee absolute protection, so users
+      should keep Android and DeadKey up to date and protect access to their
+      device and cloud accounts.
+    </p>
+
+    <h2>Children's privacy</h2>
+    <p>
+      DeadKey is not directed to children under 13. Korelis Labs does not
+      knowingly collect personal information from children through DeadKey.
+    </p>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      Korelis Labs may update this policy when DeadKey's features or legal
+      requirements change. The effective date above identifies the latest
+      revision.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions about this policy may be sent to
+      <a href="mailto:scott@korelislabs.com">scott@korelislabs.com</a>.
+    </p>
+
+    <h2>Third-party privacy policies</h2>
+    <ul>
+      <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+      <li><a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a></li>
+      <li><a href="https://www.dropbox.com/privacy">Dropbox Privacy Policy</a></li>
+    </ul>
+
+    <p><a href="./">Return to the DeadKey homepage</a></p>
+  </main>
+</body>
+</html>
